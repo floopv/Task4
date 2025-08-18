@@ -30,16 +30,19 @@ namespace Task4
                     return;
                 }
                 else
+                {
                     age = value;
-            }
+                    counter++;
+                    this.studentId = counter;
+                }
+                }
         }
 
         public List<Courses> Courses { get; set; }
 
         public Student()
         {
-            counter++;
-            this.studentId = counter;
+            
             this.Courses = new List<Courses>();
         }
 
